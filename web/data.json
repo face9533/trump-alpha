@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T07:28:00",
+  "generated_at": "2026-11-30T07:27:59",
   "as_of_date": "2026-11-27",
   "window_days": 60,
   "summary": {
     "count": 95,
     "unique_tickers": 31,
     "win_rate": 37.9,
-    "avg_return_since": -6.89,
-    "avg_excess_since": -4.87,
+    "avg_return_since": -6.86,
+    "avg_excess_since": -4.84,
     "beat_market_rate": 43.2,
     "bull_count": 30,
     "bull_win_rate": 33.3,
@@ -120,7 +120,7 @@
       },
       {
         "key": "至今",
-        "avg": -6.89,
+        "avg": -6.86,
         "win": 37.9,
         "n": 95
       }
@@ -185,9 +185,9 @@
       {
         "sector": "加密货币",
         "n": 2,
-        "avg": -19.81,
+        "avg": -18.5,
         "win": 0.0,
-        "excess": -16.6
+        "excess": -15.28
       }
     ],
     "findings": [
@@ -420,7 +420,7 @@
         "company": "比特币",
         "day_move": -1.04,
         "sentiment": "neutral",
-        "return_since": -19.38
+        "return_since": -18.05
       }
     ],
     "n_up": 29,
@@ -648,7 +648,7 @@
           "company": "比特币",
           "day_move": -1.04,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         }
       ],
       "n_up": 29,
@@ -721,7 +721,7 @@
           "company": "比特币",
           "day_move": 1.06,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "BA",
@@ -1067,7 +1067,7 @@
           "company": "比特币",
           "day_move": -2.39,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "TSM",
@@ -1337,7 +1337,7 @@
           "company": "比特币",
           "day_move": 0.08,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "PFE",
@@ -1501,7 +1501,7 @@
           "company": "比特币",
           "day_move": -5.01,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "META",
@@ -1679,7 +1679,7 @@
           "company": "比特币",
           "day_move": -1.72,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "DIS",
@@ -2004,7 +2004,7 @@
           "company": "比特币",
           "day_move": -2.94,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "NVO",
@@ -2070,7 +2070,7 @@
           "company": "比特币",
           "day_move": 0.06,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "AMZN",
@@ -2304,7 +2304,7 @@
           "company": "比特币",
           "day_move": -0.69,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "LLY",
@@ -2699,7 +2699,7 @@
           "company": "比特币",
           "day_move": -4.34,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "DJT",
@@ -2934,7 +2934,7 @@
           "company": "比特币",
           "day_move": -3.54,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "DJT",
@@ -3098,7 +3098,7 @@
           "company": "比特币",
           "day_move": 0.33,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "PFE",
@@ -3381,7 +3381,7 @@
           "company": "比特币",
           "day_move": -2.0,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "INTC",
@@ -3594,7 +3594,7 @@
           "company": "比特币",
           "day_move": 0.86,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "F",
@@ -3751,7 +3751,7 @@
           "company": "比特币",
           "day_move": -0.26,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "AMZN",
@@ -4020,7 +4020,7 @@
           "company": "比特币",
           "day_move": -5.55,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "GS",
@@ -4163,7 +4163,7 @@
           "company": "比特币",
           "day_move": 3.96,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "MRK",
@@ -4412,7 +4412,7 @@
           "company": "比特币",
           "day_move": 0.87,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "GOOGL",
@@ -4752,7 +4752,7 @@
           "company": "比特币",
           "day_move": -2.01,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "MSFT",
@@ -4860,7 +4860,7 @@
           "company": "比特币",
           "day_move": -0.74,
           "sentiment": "neutral",
-          "return_since": -19.38
+          "return_since": -18.05
         },
         {
           "ticker": "TSLA",
@@ -15590,18 +15590,18 @@
       "matched": "Bitcoin",
       "entry_date": "2026-05-28",
       "entry_price": 73536.5547,
-      "latest_date": "2026-11-28",
-      "latest_price": 59286.4297,
-      "return_since": -19.38,
+      "latest_date": "2026-11-29",
+      "latest_price": 60266.5312,
+      "return_since": -18.05,
       "return_next_day": -0.22,
       "return_3d": 0.06,
       "return_1w": -9.29,
       "max_gain": 18.8,
       "max_drawdown": -25.0,
       "bench_since": -3.48,
-      "excess_since": -15.9,
-      "days_tracked": 184,
-      "kline_read": "次日 -0.2%、3日 +0.1%、一周 -9.3%、至今 -19.4%；期间最高浮盈 +18.8%，最大回撤 -25.0%。 喊单后不升反跌。（同期标普 -3.5%，超额 -15.9%）"
+      "excess_since": -14.57,
+      "days_tracked": 185,
+      "kline_read": "次日 -0.2%、3日 +0.1%、一周 -9.3%、至今 -18.1%；期间最高浮盈 +18.8%，最大回撤 -25.0%。 喊单后不升反跌。（同期标普 -3.5%，超额 -14.6%）"
     },
     {
       "post_id": "38814",
@@ -15618,18 +15618,18 @@
       "matched": "Bitcoin",
       "entry_date": "2026-05-27",
       "entry_price": 74344.7031,
-      "latest_date": "2026-11-28",
-      "latest_price": 59286.4297,
-      "return_since": -20.25,
+      "latest_date": "2026-11-29",
+      "latest_price": 60266.5312,
+      "return_since": -18.94,
       "return_next_day": -1.09,
       "return_3d": -0.79,
       "return_1w": -4.07,
       "max_gain": 17.51,
       "max_drawdown": -25.82,
       "bench_since": -2.95,
-      "excess_since": -17.3,
-      "days_tracked": 185,
-      "kline_read": "次日 -1.1%、3日 -0.8%、一周 -4.1%、至今 -20.2%；期间最高浮盈 +17.5%，最大回撤 -25.8%。 喊单后不升反跌。（同期标普 -3.0%，超额 -17.3%）"
+      "excess_since": -15.99,
+      "days_tracked": 186,
+      "kline_read": "次日 -1.1%、3日 -0.8%、一周 -4.1%、至今 -18.9%；期间最高浮盈 +17.5%，最大回撤 -25.8%。 喊单后不升反跌。（同期标普 -3.0%，超额 -16.0%）"
     },
     {
       "post_id": "38444",
@@ -23961,10 +23961,17 @@
         },
         {
           "date": "2026-11-28",
-          "o": 59866.0664,
-          "h": 60164.1914,
-          "l": 58906.4453,
-          "c": 59286.4297
+          "o": 59866.3711,
+          "h": 60198.0898,
+          "l": 58896.0781,
+          "c": 59321.4219
+        },
+        {
+          "date": "2026-11-29",
+          "o": 59322.4531,
+          "h": 60699.0312,
+          "l": 58273.0977,
+          "c": 60266.5312
         }
       ],
       "marks": [
